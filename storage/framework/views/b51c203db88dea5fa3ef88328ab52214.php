@@ -1,0 +1,1 @@
+<?php /**PATH C:\Users\Dharmik\Downloads\well-known\resources\views/receptionist/dashboard.blade.php ENDPATH**/ ?>

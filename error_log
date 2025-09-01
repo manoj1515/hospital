@@ -1,0 +1,4 @@
+[12-Aug-2025 07:53:59 UTC] PHP Fatal error:  Cannot use App\Http\Controllers\Admin\DepartmentController as DepartmentController because the name is already in use in /home3/richcmhu/app.richcarehomeopathy.in/routes/web.php on line 9
+[12-Aug-2025 07:54:58 UTC] PHP Fatal error:  Cannot use App\Http\Controllers\Admin\DepartmentController as DepartmentController because the name is already in use in /home3/richcmhu/app.richcarehomeopathy.in/routes/web.php on line 9
+[12-Aug-2025 10:31:37 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Admin\SymptomController::store() in /home3/richcmhu/app.richcarehomeopathy.in/app/Http/Controllers/Admin/SymptomController.php on line 57
+[13-Aug-2025 08:01:29 UTC] PHP Fatal error:  Cannot redeclare App\Http\Controllers\Admin\LeadController::show() in /home3/richcmhu/app.richcarehomeopathy.in/app/Http/Controllers/Admin/LeadController.php on line 107
